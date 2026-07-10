@@ -19,5 +19,11 @@
     "swiper": "^11.1.9",
     "vite": "^5.4.0"
   },
+
+  "scripts": {
+  "dev": "vite --host 0.0.0.0",
+  "build": "npx vite build",
+  "preview": "vite preview --host 0.0.0.0"
+},
   "devDependencies": {}
 }
